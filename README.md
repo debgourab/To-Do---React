@@ -87,7 +87,7 @@ git add .
 git commit -m "style: create responsive task management UI"
 
 git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git remote add origin https://github.com/debgourab/To-Do---React.git
 git push -u origin main
 ```
 
