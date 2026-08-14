@@ -120,7 +120,7 @@ function App() {
           <div>
             <div className="eyebrow">
               <Sparkles size={16} />
-              Get things done, without the stress.
+              Get things done, without the stress!
             </div>
 
             <h1>
