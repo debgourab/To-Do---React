@@ -8,7 +8,7 @@ function Header() {
           <div className="brand-icon">
             <CheckSquare size={21} />
           </div>
-          <span>To Do</span>
+          <span>TaskFlow</span>
         </a>
 
         <div className="header-badge">
