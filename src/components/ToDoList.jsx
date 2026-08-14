@@ -8,8 +8,8 @@ function ToDoList({ todos, onToggle, onDelete, onEdit }) {
         <div className="empty-icon">
           <ListChecks size={28} />
         </div>
-        <h3>No tasks here</h3>
-        <p>Add a task above and start making progress.</p>
+        <h3>Your task list is empty</h3>
+        <p>Add your first task and start making progress.</p>
       </div>
     );
   }
